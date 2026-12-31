@@ -2,7 +2,7 @@
 
 A calm, mobile-first Progressive Web App (PWA) habit tracker designed for iPhone Safari ("Add to Home Screen") with real Web Push notifications powered by a free-tier Cloudflare Worker.
 
-> **Independent Project Notice:** SmallSteps is an independent, open-source project built from scratch for personal habit tracking and behavior-design workflows. It is not affiliated with, endorsed by, or sponsored by James Clear or the official *Atoms* app.
+> An independent, open-source habit tracker inspired by behavior-design principles—not affiliated with or endorsed by James Clear or the official Atoms app.
 
 ## Features
 
