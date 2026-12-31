@@ -281,7 +281,7 @@ export default function App() {
             <div className="flex items-center gap-2">
               <span className="inline-block h-2.5 w-2.5 rounded-full bg-[#F59E0B] shadow-[0_0_10px_rgba(245,158,11,0.8)]" />
               <h1 className="text-2xl font-bold tracking-tight text-zinc-50">
-                Atoms
+                SmallSteps
               </h1>
             </div>
             <p className="mt-0.5 text-xs text-zinc-500">

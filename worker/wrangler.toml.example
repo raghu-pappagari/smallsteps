@@ -1,4 +1,4 @@
-name = "atoms-push-worker"
+name = "smallsteps-push-worker"
 main = "index.js"
 compatibility_date = "2024-11-01"
 
@@ -11,6 +11,7 @@ VAPID_SUBJECT = "mailto:you@example.com"
 crons = ["*/5 * * * *"]
 
 # Replace with the ID printed by: npx wrangler kv namespace create ATOMS_KV
+# (Keep binding = "ATOMS_KV" to match worker/index.js)
 [[kv_namespaces]]
 binding = "ATOMS_KV"
 id = "YOUR_KV_NAMESPACE_ID"

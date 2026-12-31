@@ -302,7 +302,7 @@ export default {
         const res = await sendWebPush(
           subscription,
           {
-            title: "Atoms Ready",
+            title: "SmallSteps Ready",
             body: "iOS Web Push notifications are working.",
             url: "/",
           },

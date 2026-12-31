@@ -10,7 +10,7 @@ self.addEventListener("activate", (event) => {
 
 self.addEventListener("push", (event) => {
   let payload = {
-    title: "Atoms",
+    title: "SmallSteps",
     body: "Time for your 2-minute habit.",
     url: "/",
   };
@@ -33,7 +33,7 @@ self.addEventListener("push", (event) => {
       body: payload.body,
       icon: "/icon-192.png",
       badge: "/icon-192.png",
-      tag: `atoms-${payload.title}-${Date.now()}`,
+      tag: `smallsteps-${payload.title}-${Date.now()}`,
       data: { url: payload.url },
     })
   );

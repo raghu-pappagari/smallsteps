@@ -1,6 +1,6 @@
 {
-  "name": "Atoms — Habit Tracker",
-  "short_name": "Atoms",
+  "name": "SmallSteps -- A Habit Tracker",
+  "short_name": "SmallSteps",
   "description": "Identity-first habit tracker with quiet precision.",
   "start_url": "/",
   "scope": "/",

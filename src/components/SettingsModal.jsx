@@ -130,7 +130,7 @@ export default function SettingsModal({
     if (isIOS && !isStandalone) {
       setStatus({
         type: "info",
-        text: "On iPhone, tap Share → Add to Home Screen first, then open Atoms from your Home Screen to enable push alerts.",
+        text: "On iPhone, tap Share → Add to Home Screen first, then open SmallSteps from your Home Screen to enable push alerts.",
       });
       return;
     }
@@ -148,7 +148,7 @@ export default function SettingsModal({
       if (permission !== "granted") {
         setStatus({
           type: "err",
-          text: "Notification permission denied. Enable it in iPhone Settings → Notifications → Atoms.",
+          text: "Notification permission denied. Enable it in iPhone Settings → Notifications → SmallSteps.",
         });
         return;
       }
@@ -240,7 +240,7 @@ export default function SettingsModal({
 
   const handleExport = () => {
     const payload = {
-      app: "atoms-pwa",
+      app: "smallsteps",
       version: 1,
       exportedAt: new Date().toISOString(),
       habits,
@@ -251,7 +251,7 @@ export default function SettingsModal({
     const url = URL.createObjectURL(blob);
     const a = document.createElement("a");
     a.href = url;
-    a.download = `atoms-backup-${getLocalDateKey()}.json`;
+    a.download = `smallsteps-backup-${getLocalDateKey()}.json`;
     document.body.appendChild(a);
     a.click();
     a.remove();
@@ -349,7 +349,7 @@ export default function SettingsModal({
 
           {isIOS && !isStandalone && (
             <p className="rounded-xl border border-[#F59E0B]/30 bg-[#F59E0B]/10 p-2.5 text-[11px] leading-relaxed text-amber-100/90">
-              Add Atoms to your Home Screen first (Safari Share → Add to Home
+              Add SmallSteps to your Home Screen first (Safari Share → Add to Home
               Screen) and open it from the icon to register iOS push alerts.
             </p>
           )}
@@ -362,7 +362,7 @@ export default function SettingsModal({
               type="url"
               value={settings.workerUrl}
               onChange={(e) => onUpdateSettings({ workerUrl: e.target.value })}
-              placeholder="https://atoms-push-worker.your-subdomain.workers.dev"
+              placeholder="https://smallsteps-push-worker.your-subdomain.workers.dev"
               className="w-full rounded-xl border border-white/[0.09] bg-[#17171A] px-3 py-2 text-xs text-zinc-100 placeholder-zinc-600 focus:border-[#F59E0B]/70 focus:outline-none"
             />
           </label>

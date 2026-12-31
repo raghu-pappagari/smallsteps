@@ -19,6 +19,7 @@ worker/wrangler.toml
 
 # Personal habit backups
 atoms-backup-*.json
+smallsteps-backup-*.json
 
 # Logs & OS files
 *.log
