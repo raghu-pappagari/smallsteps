@@ -1,0 +1,6 @@
+# Backend files live on Cloudflare Workers, not Vercel
+worker/
+.env.local
+.dev.vars
+.wrangler/
+atoms-backup-*.json

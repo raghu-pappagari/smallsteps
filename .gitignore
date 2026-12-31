@@ -1,0 +1,26 @@
+# Dependencies & build output
+node_modules/
+dist/
+dist-ssr/
+
+# Local environment files & secrets
+.env
+.env.*
+!.env.example
+.dev.vars
+.dev.vars.*
+
+# Local deploy metadata & caches
+.vercel/
+.wrangler/
+
+# Personal Cloudflare Worker config (commit wrangler.toml.example instead)
+worker/wrangler.toml
+
+# Personal habit backups
+atoms-backup-*.json
+
+# Logs & OS files
+*.log
+npm-debug.log*
+.DS_Store

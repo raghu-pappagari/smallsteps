@@ -1,0 +1,16 @@
+name = "atoms-push-worker"
+main = "index.js"
+compatibility_date = "2024-11-01"
+
+[vars]
+# Replace with a contact email (Apple Web Push expects a valid mailto: address)
+VAPID_SUBJECT = "mailto:you@example.com"
+
+# Runs every 5 minutes using window matching in worker/index.js
+[triggers]
+crons = ["*/5 * * * *"]
+
+# Replace with the ID printed by: npx wrangler kv namespace create ATOMS_KV
+[[kv_namespaces]]
+binding = "ATOMS_KV"
+id = "YOUR_KV_NAMESPACE_ID"
